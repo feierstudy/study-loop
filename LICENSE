@@ -1,0 +1,39 @@
+Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+本项目 study-loop 采用 CC BY-NC 4.0 许可证。
+
+你可以：
+- 分享 — 复制、分发本项目内容
+- 改编 — 修改、重组、基于本项目创作
+
+条件是：
+- 署名 — 必须给出适当署名、许可证链接、说明是否修改
+- 非商业 — 不得用于商业目的
+
+禁止：
+- 附加限制 — 不得对本项目内容施加额外法律或技术限制
+- 无担保 — 本项目按「原样」提供，不提供任何担保
+
+完整法律文本：https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+本项目改写整合了以下作品的思路，特此署名：
+
+1. dbs-learning — dontbesilent
+   https://github.com/dontbesilent2025/dbskill
+   连续学习循环、章节化文章、反馈区、自适应学习梯度等机制源自该项目。
+   原项目许可条款见其仓库 LICENSE。
+
+2. grace-coach — Grace (CC BY-NC 4.0)
+   https://github.com/GraceXie0727/grace-coach
+   知识卡片入库、进卡前核实、认知点评、教回来核对、概念掌握进度、
+   复习笔记、备考模式等扩展思路源自该项目。
+
+3. tutor-skills — bevibing (MIT)
+   https://github.com/bevibing/tutor-skills
+   StudyVault 分层建库、四类测验会话、掌握度分级思路源自该项目。
+
+本项目为独立重写整合，未复制上述项目的原文文件。
+上游 dbskill 于 2026-11-02 更新了许可条款，对再分发有更严格限制；
+本项目仅借鉴其公开描述的方法思路，未分发其仓库内容。
+
+商业用途需联系上述原作者单独获得授权。
